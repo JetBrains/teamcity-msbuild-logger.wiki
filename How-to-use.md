@@ -6,9 +6,9 @@ tool args /noconsolelogger /l:TeamCity.MSBuild.Logger.TeamCityMSBuildLogger,path
 
 Where:
 * _**tool**_ - a build tool like _**.NET CLI**_ or _**MSBuild**_
-* _**args**_ - a set of arguments for specified build tool
-* _**/noconsolelogger**_ - to hide the information displayed from the default console logger
-* _**/l**_ - to use _TeamCity_ logger
+* _**args**_ - a set of arguments for the specified build tool
+* _**/noconsolelogger**_ - the command line argument to hide the information displayed from the default console logger
+* _**/l**_ - the command line argument to use _TeamCity_ logger, in the format: logger_class,path_to_logger_assembly[;logger_parameters]
 * _**logger_parameters**_ - a set of [logger parameters](Logger-parameters).
 
 # .NET CLI samples
