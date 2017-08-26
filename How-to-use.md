@@ -22,7 +22,7 @@ use the following command:
 dotnet build /noconsolelogger /l:TeamCity.MSBuild.Logger.TeamCityMSBuildLogger,c:\loggers\TeamCity.MSBuild.Logger.dll;teamcity
 ```
 
-# MSBuild samples
+# [MSBuild](https://msdn.microsoft.com/en-US/library/0k6kkbsd.aspx) samples
 * to build _"my.csproj"_
 * to use the _TeamCity_ logger from the directory _"c:\loggers\"_
 * to turn on a _TeamCity_ integration via [TeamCity service messages](https://confluence.jetbrains.com/display/TCD10/Build+Script+Interaction+with+TeamCity)
