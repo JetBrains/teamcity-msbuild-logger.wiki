@@ -9,7 +9,7 @@ Where:
 * _**args**_ - a set of arguments for specified build tool
 * _**/noconsolelogger**_ - to hide the information displayed from the default console logger
 * _**/l**_ - to use _TeamCity_ logger
-* _**logger_parameters**_ - a set of additional logger parameters.
+* _**logger_parameters**_ - a set of [logger parameters](Logger-parameters).
 
 # .NET CLI samples
 
@@ -28,12 +28,12 @@ dotnet build /noconsolelogger /l:TeamCity.MSBuild.Logger.TeamCityMSBuildLogger,c
 * to turn on a _TeamCity_ integration via [TeamCity service messages](https://confluence.jetbrains.com/display/TCD10/Build+Script+Interaction+with+TeamCity)
 use the following command:
 
-'''
+```
 msbuild.exe my.csproj t:/build /noconsolelogger /l:TeamCity.MSBuild.Logger.TeamCityMSBuildLogger,c:\loggers\TeamCity.MSBuild.Logger.dll;teamcity
-'''
+```
 
 and the same scenario for the cross-platform _**MSBuild**_
 
-'''
+```
 dotnet msbuild my.csproj t:/build /noconsolelogger /l:TeamCity.MSBuild.Logger.TeamCityMSBuildLogger,c:\loggers\TeamCity.MSBuild.Logger.dll;teamcity
-'''
+```
