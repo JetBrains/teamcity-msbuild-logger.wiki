@@ -1,5 +1,7 @@
 * _**TeamCity**_ - Turn on a _TeamCity_ integration via [TeamCity service messages](https://confluence.jetbrains.com/display/TCD10/Build+Script+Interaction+with+TeamCity)
 
+* _**Debug**_ - Turn on a debug mode.
+
 * _**PerformanceSummary**_ - Show the time that’s spent in tasks, targets, and projects.
 
 * _**Summary**_ - Show the error and warning summary at the end.
