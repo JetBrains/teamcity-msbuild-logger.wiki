@@ -9,7 +9,7 @@ Where:
 * _**args**_ - a set of arguments for the specified build tool
 * _**/noconsolelogger**_ - the command line argument to hide the information displayed from the default console logger
 * _**/l**_ - the command line argument to use _TeamCity_ logger (format: `logger_class,path_to_logger_assembly[;logger_parameters]`)
-* _**logger_parameters**_ - a set of [logger parameters](Logger-parameters).
+* _**logger_parameters**_ - a set of [logger parameters](Logger-parameters) separated by a semicolon.
 
 # [.NET CLI](https://www.microsoft.com/net/core) samples
 
